@@ -91,7 +91,7 @@ Những điều **luôn phải đúng**. Mỗi quy tắc có mã để tham chi�
 | wuerp_vnrd   | ta_shoefactorymst             | Thông tin nhà máy sản xuất giày                             | `ta_shoefactorymst` |
 | wuerp_vnrd   | ta_ordersizerun               | Thông tin size run của đơn hàng                             | `ta_ordersizerun`   |
 | wuerp_vnrd   | ta_shoestylecolor             | Thông tin màu sắc kiểu dáng giày                            | `ta_shoestylecolor` |
-| syscloud_vn  | ts_user                       | Thông tin người dùng                                        | `ta_shoestylecolor` |
+| syscloud_vn  | ts_user                       | Thông tin người dùng                                        | `ts_user` |
 
 > Lưu ý: Tên trong code là tên bảng được sử dụng trong các truy vấn SQL hoặc trong các repository tương ứng. Trong dự án không dùng bất cứ Stored Procedure nào do tất cả các thao tác đều được thực hiện thông qua repository.
 
