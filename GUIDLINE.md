@@ -80,10 +80,10 @@ Những điều **luôn phải đúng**. Mỗi quy tắc có mã để tham chi�
 | Database     | Bảng                          | Ý nghĩa                                                     | Tên trong code      |
 | ------------ | ----------------------------- | ----------------------------------------------------------- | ------------------- |
 | DV_DATA_LAKE | dv_rfidmatchmst               | Lưu trữ thông tin phối EPC                                  | `dv_rfidmatchmst`   |
-| DV_DATA_LAKE | dv_RFIDrecordmst_backup_Daily | Lưu trữ lịch sử vong đời của 1 EPC trong quá trình sản xuất | `dv_RFIDrecordmst`  |
-| DV_DATA_LAKE | dv_RFIDrecordmst              | Lưu trữ lịch sử vong đời của 1 EPC trong quá trình sản xuất | `dv_RFIDrecordmst`  |
-| DV_DATA_LAKE | ta_manufacturdet              | Thông tin lệnh sản xuất                                     | `ta_manufacturdet`  |
-| DV_DATA_LAKE | ta_manufacturdet              | Chi tiết lệnh sản xuất                                      | `ta_manufacturdet`  |
+| wuerp_vnrd   | dv_RFIDrecordmst_backup_Daily | Lưu trữ lịch sử vong đời của 1 EPC trong quá trình sản xuất | `dv_RFIDrecordmst`  |
+| wuerp_vnrd   | dv_RFIDrecordmst              | Lưu trữ lịch sử vong đời của 1 EPC trong quá trình sản xuất | `dv_RFIDrecordmst`  |
+| wuerp_vnrd   | ta_manufacturdet              | Thông tin lệnh sản xuất                                     | `ta_manufacturdet`  |
+| wuerp_vnrd   | ta_manufacturdet              | Chi tiết lệnh sản xuất                                      | `ta_manufacturdet`  |
 | wuerp_vnrd   | ta_brand                      | Thông tin thương hiệu                                       | `ta_brand`          |
 | wuerp_vnrd   | ta_ordermst                   | Thông tin đơn hàng                                          | `ta_ordermst`       |
 | wuerp_vnrd   | ta_orderdet                   | Chi tiết đơn hàng                                           | `ta_orderdet`       |
