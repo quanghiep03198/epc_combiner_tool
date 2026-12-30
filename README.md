@@ -104,7 +104,9 @@ py scripts/build.py -h
 py scripts/build.py --version <version> --type <developement | release | beta>
 ```
 
-**Example:** `py scripts/build.py --version v1.0.0 --type release`
+**Example:**
+
+`py scripts/build.py --version v1.0.0 --type release`
 
 ### 3. Create application installer:
 
@@ -118,14 +120,34 @@ iscc "./installer.iss"
 iscc "./updater.iss"
 ```
 
-## Contributing
+### 5. Create git tag for the release
 
-Contributions are welcome! Please fork the repository and create a pull request with your changes.
+```bash
+git tag -a <version> -m "Release <version>"
+git push origin <version>
+```
+
+## Contribution
+
+We welcome contributions to this project. If you'd like to contribute, please follow these steps:
+
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Make your changes and commit them with clear messages.
+4. Push your changes to your forked repository.
+5. Open a pull request against the `develop` branch of the main repository.
+
+## Branching Strategy
+
+- **main**: Production-ready code.
+- **develop**: Development branch for the next release.
+- **staging**: Pre-production branch for testing before merging into main.
+- **feat/\***: Developing feature branch
+- **fix/\***: Needed fix branch
+
+Create a feature branch for any new features or bug fixes.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For any questions or suggestions, please contact [quanghiep03198@gmail.com](mailto:quanghiep03198@gmail.com).
+This project is proprietary and confidential.
+Copyright (c) 2026 GreenLand International. All Rights Reserved.
