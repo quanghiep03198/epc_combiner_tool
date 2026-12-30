@@ -40,34 +40,34 @@ Những điều **luôn phải đúng**. Mỗi quy tắc có mã để tham chi�
 <table>
   <thead>
     <tr>
-      <th style="width: 10%; text-align: left;">Mã</th>
-      <th style="width: 55%; text-align: left;">Quy tắc</th>
-      <th style="width: 35%; text-align: left;">Nơi thực thi</th>
+      <th style="width: 20%; text-align: left;">Mã</th>
+      <th style="width: 50%; text-align: left;">Quy tắc</th>
+      <th style="width: 30%; text-align: left;">Nơi thực thi</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><code>BR-01</code></td>
       <td>Luôn hủy trạng thái sử dụng của bản ghi trước khi phối lại</td>
-      <td><a href='..\repositories\rfid_repository.py\#sym:reset_and_add_combinations'><code>reset_and_add_combinations</code></a></td>
+      <td><a href='.\repositories\rfid_repository.py\#sym:reset_and_add_combinations'><code>reset_and_add_combinations</code></a></td>
     </tr>
     <tr>
       <td><code>BR-02</code></td>
       <td>Chỉ phối mới lại sau 2 ngày trở lên</td>
-      <td><a href='..\repositories\rfid_repository.py\#sym:check_reasonable_combination'><code>check_reasonable_combination</code></a></td>
+      <td><a href='.\repositories\rfid_repository.py\#sym:check_reasonable_combination'><code>check_reasonable_combination</code></a></td>
     </tr>
     <tr>
       <td><code>BR-03</code></td>
       <td>Luôn phải đảm bảo trước khi phối mới thì trạm trước đó quét được của EPC này phải là thành hình (103)</td>
       <td>
-          <a href='..\repositories\rfid_repository.py\#sym:check_reasonable_combination'><code>reset_and_add_combinations</code></a>
+          <a href='.\repositories\rfid_repository.py\#sym:check_reasonable_combination'><code>reset_and_add_combinations</code></a>
       </td>
     </tr>
     <tr>
       <td><code>BR-04</code></td>
       <td>Khi bù lịch sử cho thành hình 103 thì phải luôn đảm bảo thời gian đi qua trạm này lớn hơn tất cả các trạm còn lại trong vòng đời sản xuất của nó</td>
       <td>
-          <a href='..\repositories\sql\compensate_assembly.py\#sym:COMPENSATE_ASSEMBLY_SQL'><code>COMPENSATE_ASSEMBLY_SQL</code></a>
+          <a href='.\repositories\sql\compensate_assembly.py\#sym:COMPENSATE_ASSEMBLY_SQL'><code>COMPENSATE_ASSEMBLY_SQL</code></a>
       </td>
     </tr>
   </tbody>
